@@ -1,5 +1,37 @@
-h3. General
-* "About Continued MaNGOS":https://github.com/cmangos/mangos-wotlk#readme
+h3. Documentation and guide for users and developers of the HellGroundCore project.
+
+h3. Installation
+* Getting started
+* Installing the game client
+* Building under Windows
+* Building under Linux
+* Extracting client data
+* Loading the HellGroundDB database
+* Basic configuration of core and realm
+* Starting your new server
+* Creating the administrator account
+* Adding a player account
+* Network configuration
+
+h3. Guides
+* Core overview
+* How to start developing
+* Fixing tutorials and HowTo guides
+* Common problems and solutions
+* Older guides
+
+h3. Database
+* World database
+* Realm database
+* Characters database
+
+h3. Reference
+* EventAI — database scripting by ScriptDev2
+* DBC files
+* More reference
+
+h3. Documentation and guide for users and developers
+* "About HellGroundCore":https://github.com/cmangos/mangos-wotlk#readme
 * "Beginner's Guide":https://github.com/cmangos/issues/wiki/Beginners-Guide-Home
 * "Installation Instructions":https://github.com/cmangos/issues/wiki/Installation-Instructions
 * "FAQ (Frequently Asked Questions)":https://github.com/cmangos/issues/wiki/FAQ-Frequently-Asked-Questions
